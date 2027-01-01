@@ -62,7 +62,7 @@ footer{text-align:center;color:var(--dim);padding-top:48px;padding-bottom:calc(3
     <div>
       <h1>Nonton anime, kumpulkan EXP.</h1>
       <p class="lead">RyouNIME menyatukan pemutar, daftar tontonan, dan obrolan komunitas dalam satu aplikasi Android.</p>
-      <a class="btn" href="https://github.com/ryoustream/ryoustream.github.io/releases/download/latest/app-release.apk">Unduh APK</a>
+      <a class="btn" href="https://github.com/ryoustream/ryounime-apk/releases/download/latest/app-release.apk">Unduh APK</a>
       <p class="meta" id="meta">Untuk Android 11 ke atas.</p>
     </div>
     <div class="phone">
@@ -115,7 +115,7 @@ $('view').ontouchstart=e=>x=e.touches[0].clientX;
 $('view').ontouchend=e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>40)show(now+(dx<0?1:-1))};
 show(0);
 
-fetch('https://api.github.com/repos/ryoustream/ryoustream.github.io/releases/tags/latest')
+fetch('https://api.github.com/repos/ryoustream/ryounime-apk/releases/tags/latest')
 .then(r=>{if(!r.ok)throw 0;return r.json()})
 .then(r=>{
   $('notes').textContent=r.body||'Belum ada catatan untuk rilis ini.';
